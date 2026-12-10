@@ -47,7 +47,7 @@ However, data also showed us that very few users actually engage with our guidan
 
 One obvious opportunity was the 'Add evidence of payment' screen. At the time it looked like this:
 <div style="display: flex; flex-wrap: wrap; gap: 1rem;">
-  <div style="flex: 1; max-width: 48%;">
+  <div style="flex: 1; max-width: 100%;">
     <figure>
       <img src="old-payment-evidence-screen.png" alt="A screenshot of the old version of the screen where organisations add payment evidence" style="width: 100%; height: auto;">
       <figcaption>Old version of the payment evidence screen.</figcaption>
@@ -63,7 +63,7 @@ We also added contact details to the screen so that submitters can get in touch 
 
 This is what the screen now looks like:
 <div style="display: flex; flex-wrap: wrap; gap: 1rem;">
-  <div style="flex: 1; max-width: 48%;">
+  <div style="flex: 1; max-width: 100%;">
     <figure>
       <img src="new-payment-evidence-page.png" alt="A screenshot of the new screen where organisations add payment evidence" style="width: 100%; height: auto;">
       <figcaption>Updated payment evidence screen.</figcaption>
@@ -81,32 +81,6 @@ Once the content update goes live, we will then monitor the number of claims bei
 
 
 
-
-
-### 100 claims kick-out screen variations
-
-<div style="display: flex; flex-wrap: wrap; gap: 1rem;">
-  <div style="flex: 1; max-width: 48%;">
-    <figure>
-      <img src="100-claim-single.png" alt="A screenshot of the kick-out screen variation for a single learner 100 claim" style="width: 100%; height: auto;">
-      <figcaption>100 claims with a single learner and the completion date are outside of the 3-month period</figcaption>
-    </figure>
-  </div>
-  <div style="flex: 1; max-width: 48%;">
-    <figure>
-      <img src="100-claim-multi-shared-completion-date.png" alt="A screenshot of the kick-out screen variation for 100 claims with multiple learners with one single course completion dates" style="width: 100%; height: auto;">
-      <figcaption>100 claims where there are multiple learners with different completion dates, all of which are outside of the 3-month period</figcaption>
-    </figure>
-  </div>
-</div>
-<div style="display: flex; flex-wrap: wrap; gap: 1rem;">
-  <div style="flex: 1; max-width: 48%;">
-    <figure>
-      <img src="100-claim-multi.png" alt="A screenshot of the kick-out screen variation for 100 claims with multiple learners with different course completion dates" style="width: 100%; height: auto;">
-      <figcaption>100 claims where all learners share the same completion date that is outside of the 3-month period</figcaption>
-    </figure>
-  </div>
-</div>
 
 
 
